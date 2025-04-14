@@ -2,7 +2,7 @@
 
 # Hướng Dẫn Nhập Lịch Sử Xem YouTube
 
-Bạn có thể nhập lịch sử xem YouTube của mình liên kết với tài khoản Google vào tiện ích ** [YouTube View Tracker](https://github.com/GiangHung59/Extenion/blob/962d316352b1ff6f86726e5b7cfde8329c5279af/youtube-history-extension%20kh%C3%A1%20%E1%BB%95n.zip)** của tôi. Điều này sẽ giúp bạn theo dõi số lượt xem video cá nhân và xem khi nào bạn lần đầu tiên xem mỗi video. Hướng dẫn dưới đây sẽ hướng dẫn bạn từng bước để tải lịch sử xem và nhập vào tiện ích của mình.
+Bạn có thể nhập lịch sử xem YouTube của mình liên kết với tài khoản Google vào tiện ích [**YouTube View Tracker**](https://github.com/GiangHung59/Extenion/blob/962d316352b1ff6f86726e5b7cfde8329c5279af/youtube-history-extension%20kh%C3%A1%20%E1%BB%95n.zip) của tôi. Điều này sẽ giúp bạn theo dõi số lượt xem video cá nhân và xem khi nào bạn lần đầu tiên xem mỗi video. Hướng dẫn dưới đây sẽ hướng dẫn bạn từng bước để tải lịch sử xem và nhập vào tiện ích của mình.
 
 **Lưu ý**: Việc nhập lịch sử chỉ nhập vào số lần video đã được mở (opened count), không bao gồm thời gian xem (watched time). Quá trình nhập sẽ chỉ lấy dữ liệu cho các ngày mà không có dữ liệu được ghi lại bởi tiện ích.
 
