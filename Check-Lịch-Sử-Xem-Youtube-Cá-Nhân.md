@@ -12,10 +12,9 @@ Nếu bạn muốn nhập toàn bộ lịch sử YouTube, bao gồm các ngày m
 
 **1. Mở Google Takeout**
    - Truy cập vào [Google Takeout](https://takeout.google.com).
-![Xem ảnh](https://github.com/GiangHung59/Extenion/blob/092b207d18be99a0ef29bdaccacf3ed79c0ca953/HD1.png)
 2. **Bỏ chọn tất cả các tuỳ chọn**
    - Nhấn **Deselect all** để bỏ chọn tất cả các dữ liệu.
-
+![Xem ảnh](https://github.com/GiangHung59/Extenion/blob/092b207d18be99a0ef29bdaccacf3ed79c0ca953/HD1.png)
 3. **Chọn Dữ Liệu YouTube**
    - Cuộn xuống và tìm mục **YouTube**. Đánh dấu vào ô kiểm **YouTube and YouTube Music**.
 ![Tiếp](https://github.com/GiangHung59/Extenion/blob/092b207d18be99a0ef29bdaccacf3ed79c0ca953/HD2.png)
